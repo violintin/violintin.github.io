@@ -1,28 +1,165 @@
----
-layout: none
----
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Curriculum vitae</title>
-    <style>
-      body { margin: 0; font: 1rem system-ui, sans-serif; }
-      main { display: grid; place-items: center; height: 100vh; height: 100dvh; }
-      object { width: 100%; height: 100%; }
-    </style>
+    <title>Valentin Borshch — Violinist in Warsaw</title>
+    <meta name="description" content="Listen to Valentin Borshch, a Warsaw-based violinist. Live violin for weddings, private parties and corporate events, with a setlist tailored to you.">
+    <meta name="theme-color" content="#f7f5ee">
+    <meta property="og:title" content="Valentin Borshch — Violinist in Warsaw">
+    <meta property="og:description" content="Live recordings, performances and event bookings.">
+    <meta property="og:url" content="https://violintin.github.io/">
+    <meta property="og:image" content="https://violintin.github.io/media/cover.jpg">
+    <meta property="og:image:alt" content="Valentin Borshch playing the violin">
+    <link rel="icon" href="monogram.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="player.js"></script>
   </head>
-  <body>
+  <body id="top">
+    <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="2"/>
+      </symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path d="M6 4.3q0-2 1.8-1L21 11q1.6 1 0 2L7.8 20.7q-1.8 1-1.8-1Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="skip" viewBox="0 0 24 24">
+        <path d="M5 5v14l11-7zM17 5h2.5v14H17z" fill="currentColor"/>
+      </symbol>
+    </svg>
+
+    <header class="wrap">
+      <a href="#top" aria-label="Valentin Borshch home"><img class="logo" src="monogram.svg" width="76" height="52" alt=""></a>
+      <button class="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false" hidden></button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#performances">Performances</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button" href="https://wa.me/48574065903?text=Hi%20Valentin%2C%20are%20you%20available%20to%20play%20at%20my%20event%3F" target="_blank" rel="noopener" aria-label="Book an event on WhatsApp">
+        Book an event <svg aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    </header>
+
     <main>
-      {% assign cv = site.static_files | where: "path", "/cv.pdf" | first %}
-      {% if cv %}
-        <object data="{{ cv.path }}" type="application/pdf" aria-label="Curriculum vitae">
-          <a href="{{ cv.path }}">Open the résumé</a>
-        </object>
-      {% else %}
-        <p>Résumé coming soon.</p>
-      {% endif %}
+      <section class="hero" aria-labelledby="name">
+        <div class="wrap">
+          <div class="intro">
+            <p class="label"><span class="dot"></span> Violinist <span class="dash"></span> Warsaw, Poland</p>
+            <h1 id="name">Valentin <em>Borshch</em></h1>
+            <p class="lead">Live violin for weddings, private celebrations and corporate events.</p>
+
+            <audio src="media/autumn-leaves.mp3" controls preload="none" aria-label="Autumn Leaves"></audio>
+            <div class="player" role="group" aria-label="Live recordings" hidden>
+              <button class="play" aria-label="Play">
+                <svg aria-hidden="true"><use href="#play"/></svg>
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h5v16H5zM14 4h5v16h-5z" fill="currentColor"/></svg>
+              </button>
+              <div class="track">
+                <span class="track-title" aria-live="polite"></span>
+                <div class="transport">
+                  <button class="previous" aria-label="Previous track"><svg aria-hidden="true"><use href="#skip"/></svg></button>
+                  <button class="next" aria-label="Next track"><svg aria-hidden="true"><use href="#skip"/></svg></button>
+                </div>
+                <div class="seek">
+                  <input aria-label="Seek in recording" type="range" min="0" max="100" step="0.1" value="0">
+                </div>
+                <span class="time"></span>
+              </div>
+            </div>
+          </div>
+          <div class="portrait" aria-hidden="true">
+            <div class="sun"></div>
+            <svg viewBox="0 0 1000 800" class="strings" preserveAspectRatio="none" fill="none" stroke="currentColor">
+              <path d="M2 832C242 185 718 825 1004 118"/>
+              <path d="M30 832C255 208 734 848 1004 166"/>
+              <path d="M58 832C268 231 750 871 1004 214"/>
+              <path d="M86 832C281 254 766 894 1004 262"/>
+            </svg>
+            <img src="media/valentin.webp" alt="" width="1386" height="1485" fetchpriority="high">
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap section" id="performances">
+        <div class="section-title">
+          <h2>Live <em>performances</em></h2>
+          <a class="more" href="https://www.instagram.com/warsaw_violin_live/" target="_blank" rel="noopener">
+            More on Instagram <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+        </div>
+        <div class="films">
+          <a href="media/besame-mucho.mp4" class="film">
+            <div class="still">
+              <img src="media/besame-mucho.webp" width="720" height="900" alt="Violin and piano at a wedding" loading="lazy">
+              <span class="watch"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="duration">0:59</span>
+            </div>
+            <h3>Bésame Mucho</h3>
+            <p>Violin &amp; piano</p>
+          </a>
+          <a href="media/tico-tico.mp4" class="film">
+            <div class="still">
+              <img src="media/tico-tico.webp" width="720" height="900" alt="Valentin playing outdoors in Saska Kępa" loading="lazy">
+              <span class="watch"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="duration">1:03</span>
+            </div>
+            <h3>Tico-Tico</h3>
+            <p>Solo violin</p>
+          </a>
+          <a href="media/titanic.mp4" class="film">
+            <div class="still">
+              <img src="media/titanic.webp" width="720" height="900" alt="Valentin and a pianist beside tall windows" loading="lazy">
+              <span class="watch"><svg aria-hidden="true"><use href="#play"/></svg></span>
+              <span class="duration">0:16</span>
+            </div>
+            <h3>Theme from Titanic</h3>
+            <p>Violin &amp; piano</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="wrap section about" id="about">
+        <div class="photos">
+          <img width="1080" height="1260" src="media/katowice.webp" alt="On stage after a concert at the Academy of Music in Katowice" loading="lazy">
+          <img width="748" height="997" src="media/duo.webp" alt="Playing a violin and piano duet in Warsaw" loading="lazy">
+        </div>
+        <div>
+          <h2>About <em>me</em></h2>
+          <p>I’m Valentin, a violinist based in Warsaw. I play solo, with a pianist and in a string quartet.</p>
+          <p>My repertoire ranges from Myroslav Skoryk’s <em>Melody</em> to jazz standards like <em>Autumn Leaves</em>. For your event, we’ll choose the music together.</p>
+          <h3 class="label">Music education</h3>
+          <ul>
+            <li>Karol Szymanowski Academy of Music <span>Katowice, Poland</span></li>
+            <li>Kharkiv National University of Arts <span>Kharkiv, Ukraine</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="wrap section">
+          <h2>Let’s talk <em>music.</em></h2>
+          <p>Tell me your date, venue and a song you’d love to hear. I’ll build a setlist around your event.</p>
+          <a class="button" href="https://wa.me/48574065903" target="_blank" rel="noopener">
+            Message on WhatsApp <svg aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+          <a class="phone" href="tel:+48574065903">+48 574 065 903</a>
+        </div>
+      </section>
     </main>
+
+    <footer class="wrap">
+      <span>© Valentin Borshch</span>
+      <a href="https://www.instagram.com/warsaw_violin_live/" target="_blank" rel="noopener">Instagram <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="https://www.facebook.com/valentin.borshch.3/" target="_blank" rel="noopener">Facebook <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <dialog aria-label="Live performance">
+      <button aria-label="Close video" autofocus>×</button>
+      <video playsinline controls></video>
+    </dialog>
   </body>
 </html>
