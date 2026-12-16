@@ -1,0 +1,28 @@
+---
+layout: none
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Curriculum vitae</title>
+    <style>
+      body { margin: 0; font: 1rem system-ui, sans-serif; }
+      main { display: grid; place-items: center; height: 100vh; height: 100dvh; }
+      object { width: 100%; height: 100%; }
+    </style>
+  </head>
+  <body>
+    <main>
+      {% assign cv = site.static_files | where: "path", "/cv.pdf" | first %}
+      {% if cv %}
+        <object data="{{ cv.path }}" type="application/pdf" aria-label="Curriculum vitae">
+          <a href="{{ cv.path }}">Open the résumé</a>
+        </object>
+      {% else %}
+        <p>Résumé coming soon.</p>
+      {% endif %}
+    </main>
+  </body>
+</html>
