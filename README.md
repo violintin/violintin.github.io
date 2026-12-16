@@ -1,13 +1,16 @@
 # [Valentin Borshch · Violinist in Warsaw](https://violintin.github.io/)
 
 GitHub Pages publishes `docs/` from `main`. No build step or external embeds.
-Open `docs/index.html` in a browser to preview the page.
+Open `docs/index.html` in a browser to preview the page. Polish is the default.
+Use [English](https://violintin.github.io/?lang=en) or [Ukrainian](https://violintin.github.io/?lang=uk) links to share a translation.
 
-- `docs/index.html` — biography, education, video links and booking details.
+- `docs/index.html` — page structure and Polish copy.
+- `docs/languages.js` — English and Ukrainian translations, player labels and booking messages.
 - `docs/style.css` — layout and typography.
 - `docs/player.js` — audio playlist, video viewer and mobile navigation.
 - `docs/media/` — photos, videos, audio and waveform images. Each recording and its waveform share a filename stem.
-- `docs/fonts/` — locally hosted Newsreader and DM Sans, with their licenses.
+- `docs/motion.js` — scroll through each image sheet in reading order. Each canvas has the width and height of a single frame. Reduced motion and data saving use the stills instead.
+- `docs/fonts/` — Newsreader and DM Sans, plus Source Serif 4 and Onest for Ukrainian. Licenses are included.
 
 ## Sources
 
@@ -15,6 +18,7 @@ The [Instagram profile](https://www.instagram.com/warsaw_violin_live/) lists eve
 
 | Media | Original Instagram posts |
 | --- | --- |
-| Portrait and photographs | [Warsaw violin and piano](https://www.instagram.com/p/DcVjwDtESX0/), [After the concert in Katowice](https://www.instagram.com/p/DgLS5zeRYf2/) |
+| Main portrait | [Warsaw violin and piano](https://www.instagram.com/p/DcVjwDtESX0/) |
+| Scroll sequences | [Violin close-up](https://www.instagram.com/reel/DeiFdsMITDH/) (96 frames), [Solo portrait](https://www.instagram.com/reel/Dc6rUQ4RMlq/) (64 frames) |
 | Audio | [Autumn Leaves](https://www.instagram.com/reel/DeiAW2PISx_/), [Melody](https://www.instagram.com/reel/DfucE3YRtLO/), [Shchedryk](https://www.instagram.com/reel/DfuY9PRRv0r/) |
 | Video | [Bésame Mucho](https://www.instagram.com/reel/DbBodAYRCby/), [Tico-Tico](https://www.instagram.com/reel/DeiFdsMITDH/), [Theme from Titanic](https://www.instagram.com/reel/Dc9ChbeNjBp/) |

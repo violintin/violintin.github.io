@@ -20,8 +20,8 @@ document.addEventListener('keydown', event => {
 // The durations let the player render before it requests any audio.
 const recordings = [
   { title: 'Autumn Leaves', file: 'autumn-leaves', seconds: 37.82 },
-  { title: 'Melody', file: 'melody', seconds: 40.59 },
-  { title: 'Shchedryk', file: 'shchedryk', seconds: 34 }
+  { get title() { return translate('melody'); }, file: 'melody', seconds: 40.59 },
+  { get title() { return translate('shchedryk'); }, file: 'shchedryk', seconds: 34 }
 ];
 const audio = document.querySelector('audio');
 const player = document.querySelector('.player');
@@ -46,7 +46,7 @@ function updatePosition() {
 
 function updateButton() {
   play.classList.toggle('playing', !audio.paused);
-  play.setAttribute('aria-label', `${audio.paused ? 'Play' : 'Pause'} ${recordings[index].title}`);
+  play.setAttribute('aria-label', `${translate(audio.paused ? 'play' : 'pause')} ${recordings[index].title}`);
 }
 
 function selectTrack(step) {
@@ -64,7 +64,7 @@ function selectTrack(step) {
 function playTrack() {
   title.textContent = recordings[index].title;
   audio.play().catch(error => {
-    if (error.name !== 'AbortError') title.textContent = 'Unable to play. Try again.';
+    if (error.name !== 'AbortError') title.textContent = translate('error');
   });
 }
 
@@ -79,6 +79,10 @@ audio.addEventListener('timeupdate', updatePosition);
 audio.addEventListener('play', updateButton);
 audio.addEventListener('pause', updateButton);
 audio.addEventListener('ended', () => { audio.currentTime = 0; });
+document.addEventListener('localechange', () => {
+  title.textContent = recordings[index].title;
+  updateButton();
+});
 selectTrack(0);
 audio.hidden = true;
 player.hidden = false;
