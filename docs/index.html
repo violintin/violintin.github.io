@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title data-i18n="title">Valentin Borshch — Skrzypek w Warszawie</title>
     <meta name="description" data-i18n="description:content" content="Posłuchaj nagrań Valentina Borshcha. Skrzypce na żywo na ślubach, przyjęciach i imprezach firmowych w Warszawie.">
-    <meta name="theme-color" content="#f7f5ee">
+    <meta name="theme-color" content="#faf7ef">
     <meta property="og:title" data-i18n="title:content" content="Valentin Borshch — Skrzypek w Warszawie">
     <meta property="og:description" data-i18n="short:content" content="Nagrania, występy na żywo i rezerwacja terminów.">
     <meta property="og:url" content="https://violintin.github.io/">
@@ -86,7 +86,11 @@
 
       <section id="performances">
         <div class="stage">
-          <canvas data-sequence="bow" width="480" height="222" aria-hidden="true"></canvas>
+          <canvas data-sequence="bow" width="480" height="222" data-small="320x148" aria-hidden="true"></canvas>
+          <label class="motion-choice" hidden>
+            <input type="checkbox" autocomplete="off">
+            <span data-i18n="motion">Animacje przy przewijaniu</span>
+          </label>
           <div class="wrap section-title">
             <h2 data-i18n="live">Występy <em>na żywo</em></h2>
             <a class="more" href="https://www.instagram.com/warsaw_violin_live/" target="_blank" rel="noopener">
@@ -126,7 +130,7 @@
       </section>
 
       <section class="wrap section about" id="about">
-        <canvas data-sequence="solo" width="400" height="500" role="img" data-i18n="solo:aria-label" aria-label="Valentin Borshch gra na skrzypcach"></canvas>
+        <canvas data-sequence="solo" width="400" height="500" data-small="272x340" role="img" data-i18n="solo:aria-label" aria-label="Valentin Borshch gra na skrzypcach"></canvas>
         <div>
           <h2 data-i18n="bioTitle">O <em>mnie</em></h2>
           <p data-i18n="bio">Nazywam się Valentin Borshch. Mieszkam w&nbsp;Warszawie i&nbsp;gram na skrzypcach solo, w&nbsp;duecie z&nbsp;pianistą oraz w&nbsp;kwartecie smyczkowym.</p>

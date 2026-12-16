@@ -17,10 +17,11 @@
 }
 
 :root {
-  --ink: #122422;
-  --paper: #f7f5ee;
-  --accent: #007b70;
-  --line: #19191636;
+  --ink: #141c33;
+  --paper: #faf7ef;
+  --accent: #324ac3;
+  --copper: #c1602c;
+  --line: #141c3336;
   --serif: Newsreader, 'Times New Roman', serif;
   color: var(--ink);
   background: var(--paper);
@@ -77,7 +78,7 @@ header { position: relative; z-index: 2; gap: clamp(18px, 2.4vw, 40px); height: 
 .logo { width: clamp(55px, 4.5vw, 72px) }
 nav { margin-inline: auto; gap: clamp(22px, 3vw, 52px) }
 .languages { gap: .3em; font-size: .82rem; font-weight: 650; letter-spacing: .04em }
-.languages a { padding: .6em .38em; color: #515c57 }
+.languages a { padding: .6em .38em; color: #545361 }
 .languages a[aria-current], .languages a:hover { color: var(--accent); text-decoration: underline 2px; text-underline-offset: .45em }
 nav, footer, .button, .more { font-size: .95rem; letter-spacing: -.02em }
 nav a, footer a, .more, .transport button { transition: color .18s }
@@ -102,7 +103,7 @@ nav a:hover, footer a:hover, .transport button:hover { color: var(--accent) }
 .hero .wrap { position: relative; display: flex; align-items: center; min-height: min(49.8vw, 797px) }
 .intro { position: relative; z-index: 1; padding-block: clamp(46px, 4.6vw, 76px) clamp(60px, 5.4vw, 86px) }
 .label { display: flex; gap: 1em; align-items: center; font: 650 .77rem/1.4 'DM Sans', sans-serif; text-transform: uppercase; letter-spacing: .14em }
-.dot { width: .8em; height: .8em; border-radius: 50%; background: var(--accent) }
+.dot { width: .8em; height: .8em; border-radius: 50%; background: var(--copper) }
 .dash { width: 2.8em; height: 1px; background: currentColor }
 h1, h2, h3 { font: 400 1em/1 var(--serif); letter-spacing: -.055em }
 h1 { font-size: clamp(6.6rem, 11vw, 11rem); line-height: .84; margin: .29em 0 .1em -.02em; letter-spacing: -.055em }
@@ -133,7 +134,7 @@ audio, .player { margin-top: clamp(26px, 2.65vw, 44px) }
   color: white;
   transition: background .2s, transform .2s;
 }
-.play:hover { transform: scale(1.05); background: #005950 }
+.play:hover { transform: scale(1.05); background: #233692 }
 .play svg { width: 40%; height: 40% }
 .play.playing svg:first-child, .play:not(.playing) svg:last-child { display: none }
 .track { flex: 1; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 16px }
@@ -147,7 +148,7 @@ audio, .player { margin-top: clamp(26px, 2.65vw, 44px) }
   content: '';
   display: block;
   height: 31px;
-  background: linear-gradient(to right, var(--accent) var(--progress), #65635e var(--progress));
+  background: linear-gradient(to right, var(--accent) var(--progress), #666475 var(--progress));
   mask: var(--wave) center / 100% 100% no-repeat;
 }
 .seek input { margin: 0; position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer }
@@ -156,11 +157,26 @@ audio, .player { margin-top: clamp(26px, 2.65vw, 44px) }
 
 /* Performances */
 .section { padding-block: clamp(64px, 7vw, 112px) }
-.stage { position: relative; isolation: isolate; background: #0a2426; color: var(--paper) }
+.stage { position: relative; isolation: isolate; background: var(--ink); color: var(--paper) }
 canvas { display: block; width: 100%; object-fit: cover; background: center / cover no-repeat }
 .stage canvas, .stage::after { position: absolute; inset: 0; height: 100%; z-index: -1 }
 .stage canvas { background-image: url(media/bow.webp) }
-.stage::after { content: ''; background: linear-gradient(to top, #041b1df5 0%, #051c1eaa 43%, #001a1a14 92%) }
+.stage::after { content: ''; background: linear-gradient(to top, #090e21f5 0%, #0c0f23b0 43%, #0f112314 92%) }
+.motion-choice {
+  position: absolute;
+  top: 20px;
+  right: 6%;
+  display: flex;
+  align-items: center;
+  gap: .65em;
+  padding: .8em 1.2em;
+  font-size: .875rem;
+  background: #0b1022dc;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.motion-choice input { margin: 0; width: 1.15em; height: 1.15em; accent-color: var(--accent) }
+.motion-choice input:focus-visible { outline-color: var(--paper) }
 .section-title {
   display: flex;
   align-items: baseline;
@@ -199,7 +215,7 @@ dialog button { position: absolute; top: 12px; right: 12px; width: 44px; height:
 .about ul { list-style: none; padding: 0; margin-top: 1em }
 .about li { padding: .9em 0; border-top: 1px solid var(--line); font-weight: 550; font-size: 1.07rem; letter-spacing: -.02em }
 .about li span { display: block; font-weight: 400; margin-top: .2em }
-#contact { position: relative; isolation: isolate; overflow: hidden; text-align: center; color: var(--paper); background: #0c3535 }
+#contact { position: relative; isolation: isolate; overflow: hidden; text-align: center; color: var(--paper); background: #10152b }
 #contact::before, #contact::after {
   content: '';
   position: absolute;
@@ -214,7 +230,7 @@ dialog button { position: absolute; top: 12px; right: 12px; width: 44px; height:
 #contact p { max-width: 26em; margin: .7em auto 1.75em }
 #contact a:focus-visible { outline-color: var(--paper) }
 #contact .button { background: var(--paper); color: var(--ink) }
-#contact .button:hover { background: #b5ebd6 }
+#contact .button:hover { background: #f6c996 }
 .phone { display: inline-block; font-weight: 550; margin-left: 1.5em }
 .phone:hover { text-decoration: underline }
 footer { gap: 2.2em; padding-block: 36px }

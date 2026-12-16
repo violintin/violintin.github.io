@@ -9,7 +9,8 @@ Use [English](https://violintin.github.io/?lang=en) or [Ukrainian](https://violi
 - `docs/style.css` — layout and typography.
 - `docs/player.js` — audio playlist, video viewer and mobile navigation.
 - `docs/media/` — photos, videos, audio and waveform images. Each recording and its waveform share a filename stem.
-- `docs/motion.js` — scroll through each image sheet in reading order. Each canvas has the width and height of a single frame. Reduced motion and data saving use the stills instead.
+- `docs/motion.js` — shows stills first, then loads each frame sheet as its section approaches. Phones and Data Saver use `*-frames-small.webp`. In reduced-motion mode, a switch over the performance banner lets visitors opt in.
+  Each sheet stores frames in reading order. The canvas dimensions describe the full-size frame; `data-small` describes the compact frame.
 - `docs/fonts/` — Newsreader and DM Sans, plus Source Serif 4 and Onest for Ukrainian. Licenses are included.
 
 ## Sources
@@ -19,6 +20,6 @@ The [Instagram profile](https://www.instagram.com/warsaw_violin_live/) lists eve
 | Media | Original Instagram posts |
 | --- | --- |
 | Main portrait | [Warsaw violin and piano](https://www.instagram.com/p/DcVjwDtESX0/) |
-| Scroll sequences | [Violin close-up](https://www.instagram.com/reel/DeiFdsMITDH/) (96 frames), [Solo portrait](https://www.instagram.com/reel/Dc6rUQ4RMlq/) (64 frames) |
+| Scroll sequences | [Violin close-up](https://www.instagram.com/reel/DeiFdsMITDH/) (96 frames, 48 compact), [Solo portrait](https://www.instagram.com/reel/Dc6rUQ4RMlq/) (64 frames, 36 compact) |
 | Audio | [Autumn Leaves](https://www.instagram.com/reel/DeiAW2PISx_/), [Melody](https://www.instagram.com/reel/DfucE3YRtLO/), [Shchedryk](https://www.instagram.com/reel/DfuY9PRRv0r/) |
 | Video | [Bésame Mucho](https://www.instagram.com/reel/DbBodAYRCby/), [Tico-Tico](https://www.instagram.com/reel/DeiFdsMITDH/), [Theme from Titanic](https://www.instagram.com/reel/Dc9ChbeNjBp/) |
